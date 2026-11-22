@@ -37,7 +37,7 @@ class State(TypedDict):
 def agent_node(state: State) -> dict:
     response = client.messages.create(
         model=CLAUDE_MODEL,
-        max_tokens=1200,
+        max_tokens=2000,
         system=SYSTEM_PROMPT,
         tools=TOOL_SPECS,
         messages=state["messages"],

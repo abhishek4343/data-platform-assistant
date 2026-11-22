@@ -18,7 +18,7 @@ PIPELINES = {
 }
 ERRORS = {
     "market_data_api_daily": ["ReadTimeout on vendor API call", "HTTP 503 from vendor API"],
-    "crm_accounts_sftp": ["Column count mismatch: 312 rows quarantined", "SFTP file not found"],
+    "crm_accounts_sftp": ["Column count mismatch: file rejected, 0 rows loaded", "SFTP file not found"],    
     "trades_nifi": ["Unable to execute SQL select query", "Queue back-pressure timeout"],
     "positions_nifi": ["Unable to execute SQL select query", "COPY INTO failed: number of columns does not match"],
     "risk_reports_mart": ["Upstream dependency late: positions_nifi", "Row count reconciliation failed (0.4% diff)"],

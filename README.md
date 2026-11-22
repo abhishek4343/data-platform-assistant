@@ -36,6 +36,11 @@ python tests/test_sql_guardrails.py                      # SQL tool rejects anyt
 
 What was tried and what changed is logged in [notes/retrieval-experiments.md](notes/retrieval-experiments.md) and [notes/agent-observations.md](notes/agent-observations.md).
 
+### Ask the agent
+```
+python src\agent.py "Why did crm_accounts_sftp fail recently, and how do I fix it?"
+```
+
 ## Demo
 
 ```text
